@@ -1,0 +1,238 @@
+.reel-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  background: #000;
+}
+
+.reel {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  scroll-snap-align: start;
+  overflow: hidden;
+}
+
+.reel-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right-side actions */
+.reel-actions {
+  position: absolute;
+  right: 10px;
+  top: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  z-index: 2;
+}
+
+.action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.3s;
+}
+
+.icon-btn:hover {
+  transform: scale(1.2);
+}
+
+.icon-btn.liked {
+  color: #ff4757;
+}
+
+.icon-btn.saved {
+  color: #ffd166;
+}
+
+.icon-btn svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.icon-label {
+  font-size: 12px;
+  color: white;
+  margin-top: 4px;
+}
+
+/* Reel footer above bottom nav */
+.reel-footer {
+  position: absolute;
+  bottom: 70px; /* above bottom-nav */
+  left: 12px;
+  right: 12px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reel-footer .desc {
+  font-size: 14px;
+  color: #fff;
+}
+
+.reel-footer .visit-btn {
+  background: #ff6b6b;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.reel-footer .visit-btn:hover {
+  background: #ff4b4b;
+}
+
+/* Bottom navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(20, 20, 20, 0.5);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 3;
+}
+
+.bottom-nav button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bottom-nav .nav-label {
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.no-reels {
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Comment drawer */
+.comment-drawer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-height: 60%;
+  background: #1c1c1c;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 5;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-weight: 500;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.comment-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+}
+
+.comment-item {
+  margin-bottom: 8px;
+  color: #ddd;
+  font-size: 14px;
+}
+
+.no-comments {
+  color: #888;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.comment-input {
+  display: flex;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px;
+  background: #111;
+}
+
+.comment-input input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  background: #222;
+  color: #fff;
+  font-size: 14px;
+}
+
+.comment-input button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #ff6b6b;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.comment-input button:hover {
+  background: #ff4b4b;
+}
+
+.bottom-nav button.active {
+  color: #e4f5a8; /* example highlight color */
+}
+
+

@@ -1,0 +1,31 @@
+:root {
+  --bg-1: #071329; /* dark blue */
+  --bg-2: #0f2a45; /* lighter shade of dark blue */
+  --card-bg: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  --card-border: rgba(255,255,255,0.06);
+  --text: #e8f2ff;
+  --muted: #9fb0c9;
+  --primary: #2f6fff;
+  --primary-contrast: #ffffff;
+  --input-bg: rgba(255,255,255,0.02);
+  --input-border: rgba(255,255,255,0.06);
+  --shadow: 0 10px 30px rgba(2,6,23,0.6);
+  --radius: 10px;
+  --card-padding: 28px;
+}
+
+/* Light mode uses system preference */
+@media (prefers-color-scheme: light) {
+  :root{
+    --bg-1: #f2f9ff;
+    --bg-2: #e6f2ff;
+    --card-bg: #ffffff;
+    --card-border: rgba(16,24,40,0.06);
+    --text: #071329;
+    --muted: #475569;
+    --primary: #1e66ff;
+    --input-bg: #f7fbff;
+    --input-border: rgba(12,20,40,0.06);
+    --shadow: 0 10px 30px rgba(15,23,42,0.06);
+  }
+}
